@@ -1,0 +1,14 @@
+{
+  "name": "planfakt-site",
+  "version": "1.0.0",
+  "description": "Дашборд план-факта Павлика",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "express-session": "^1.18.0",
+    "@upstash/redis": "^1.34.0"
+  }
+}
